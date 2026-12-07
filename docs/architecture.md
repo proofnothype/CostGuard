@@ -99,7 +99,7 @@ The prototype uses a configurable model, a request timeout and error handling so
 - Live evaluation: six locally reported passes against predefined expected evidence IDs and status. The same questions appear as examples in the dashboard. The cases cover global results, exceptions, C0007, overlapping benefits, maintenance benchmarking and an unsupported future forecast.
 - Review follow-up: three additional offline regression cases cover zero implementation expenditure, an inflated claim with reduced workload, and a one-penny under-claim. All three passed locally. The original regional savings totals and claim counts were unchanged; the reporting run also returned all 20 regional/category benchmark rows.
 - Dashboard: manual checks during development; no automated UI test suite is claimed.
-- Proposed CI: rebuild the synthetic dataset on a clean runner and run offline tests, without API credentials or live model calls. It is not a deployment pipeline.
+- CI: GitHub Actions rebuilds the synthetic dataset on a clean runner and executes the offline regression suite without API credentials or live model calls. The initial workflow passed successfully. It is not a deployment pipeline.
 
 ## Before enterprise use
 
