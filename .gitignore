@@ -1,0 +1,30 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Credentials and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Generated synthetic data
+data/raw/
+data/expected/
+
+# Temporary review and debugging files
+*.zip
+check_gemini.py
+
+# Operating system files
+.DS_Store
+Thumbs.db
