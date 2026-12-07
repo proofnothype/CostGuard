@@ -1,4 +1,5 @@
 # CostGuard
+[![CI Tests](https://github.com/proofnothype/CostGuard/actions/workflows/tests.yml/badge.svg)](https://github.com/proofnothype/CostGuard/actions/workflows/tests.yml)
 
 A small prototype for checking IT operations savings and comparing costs across regions.
 
